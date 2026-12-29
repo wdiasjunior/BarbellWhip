@@ -79,7 +79,8 @@ const Header = (props: IProps) => {
 
   const importProgram = useCallback(() => {
     if (props.importProgram) {
-      props.importProgram();
+      // importProgram is async; never let a rejection become an unhandled promise
+      Promise.resolve(props.importProgram()).catch((error) => console.error("Header: importProgram failed", error));
     } else {
       console.warn("Header: importProgram callback not provided");
     }

@@ -1,9 +1,9 @@
-import React, { useState, useLayoutEffect, useMemo } from "react";
+import React, { useState, useLayoutEffect, useMemo, useRef } from "react";
 import { Text, View, TouchableOpacity, ScrollView } from "react-native";
 import Modal from "react-native-modal";
 import Ionicons from "react-native-vector-icons/Ionicons";
 import Share from "react-native-share";
-import { pick as documentPick } from "@react-native-documents/picker";
+import { pick as documentPick, isErrorWithCode, errorCodes, type DocumentPickerResponse } from "@react-native-documents/picker";
 import { useIsFocused } from "@react-navigation/native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -67,7 +67,7 @@ const ProgramEditorPage = ({ navigation }) => {
         <Header
           title={selectedLocale.programEditorPage.title}
           import={true}
-          importProgram={importProgram}
+          importProgram={() => importProgramRef.current()}
         />
     });
   }
@@ -118,25 +118,55 @@ const ProgramEditorPage = ({ navigation }) => {
   }
 
   const importProgram = async () => {
-    let file: any;
+    let file: DocumentPickerResponse;
     try {
-      file = await documentPick();
-    } catch {
-      return; // user cancelled the picker
+      [file] = await documentPick();
+    } catch (error: any) {
+      if (isErrorWithCode(error) && error.code === errorCodes.OPERATION_CANCELED) {
+        return; // user cancelled the picker
+      }
+      console.error("importProgram: picker failed", error);
+      alert(`${selectedLocale.fileSystem.errorReading}\n${error?.code ?? ""} ${error?.message ?? error}`.trim());
+      return;
     }
 
-    // if (file[0].type === "application/json") {
-    // this apparently does not work in some older android versions for whatever
-    // reason and returns type: "application/octet-stream". so I'm checking the file name
-    // GoHorse is just doing it's thing I guess
-    if (file[0].name.includes(".json")) {
-      const fileContent = await readImportedJSON(file[0].uri, selectedLocale.fileSystem.errorReading);
-      const programData = typeof fileContent === "string" ? JSON.parse(fileContent) : fileContent;
-      await saveProgram(file[0].name, programData, true);
-    } else {
+    if (file.error) {
+      // metadata (name/size/type) could not be read, the uri is usually still readable
+      console.warn("importProgram: picker metadata error", file.error);
+    }
+
+    // `name` can be null when the content provider does not expose it, fall back to the uri
+    const fileName = file.name ?? decodeURIComponent(file.uri.split("/").pop() ?? "");
+
+    // checking `type === "application/json"` alone does not work in some android versions /
+    // file providers, which report "application/octet-stream". so the file name is checked too
+    const isJSON = fileName.toLowerCase().endsWith(".json") || file.type === "application/json";
+    if (!isJSON) {
       alert(selectedLocale.fileSystem.invalidFileType);
+      return;
+    }
+
+    try {
+      const fileContent = await readImportedJSON(file.uri, selectedLocale.fileSystem.errorReading);
+      if (fileContent === null) return; // readImportedJSON already alerted
+
+      const programData = JSON.parse(fileContent);
+      if (typeof programData?.programName !== "string" || !Array.isArray(programData?.trainingProgram)) {
+        alert(selectedLocale.fileSystem.invalidFileType);
+        return;
+      }
+
+      await saveProgram(fileName, programData, true);
+    } catch (error: any) {
+      console.error("importProgram failed", error);
+      alert(`${selectedLocale.fileSystem.errorReading}\n${error?.message ?? error}`);
     }
   }
+
+  // the header is configured once on first render (see onScreenLoad), so it would otherwise
+  // keep a stale importProgram closure (stale locale etc.). the ref always points to the latest one.
+  const importProgramRef = useRef(importProgram);
+  importProgramRef.current = importProgram;
 
   const setupNewProgram = () => {
     setProgramEditorMode("Create");

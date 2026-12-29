@@ -1,0 +1,3648 @@
+{
+  "programName": "12-Week",
+  "description": "12-week, 4-day program built around high-bar ATG squatting, conventional deadlifting, and three weekly bench exposures. Box squats use a heavy but non-grinding single with the user's bench-and-mat height progression. Paused squat and paused bench work are rotated through the cycle. Weeks 4 and 8 are pivots; week 12 tapers for testing.",
+  "weightUnit": "kg",
+  "oneRMs": [
+    {
+      "id": "1",
+      "name": "Squat",
+      "weight": "170"
+    },
+    {
+      "id": "2",
+      "name": "Bench Press",
+      "weight": "135"
+    },
+    {
+      "id": "3",
+      "name": "Deadlift",
+      "weight": "220"
+    }
+  ],
+  "trainingProgram": [
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 4 mats. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 4 mats."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "85",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "4",
+                  "percentage": "72.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "80",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "67.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "80",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "1-2 second pause in the bottom; stay tight and drive up."
+                },
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "4",
+                  "reps": "5",
+                  "percentage": "72.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use a controlled 1-2 second pause on every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Paused Bench Press",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "80",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Pause every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "5",
+                  "reps": "5",
+                  "percentage": "70",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 3 mats. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 3 mats."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "87.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "4",
+                  "percentage": "75",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "82.5",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "70",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "82.5",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Competition-style high-bar ATG squat; no intentional pause."
+                },
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "4",
+                  "reps": "5",
+                  "percentage": "75",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use consistent depth and high-bar technique."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "3",
+                  "percentage": "82.5",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Use a competition pause."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "5",
+                  "reps": "5",
+                  "percentage": "72.5",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 2 mats. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 2 mats."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "3",
+                  "percentage": "77.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "85",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "4",
+                  "percentage": "72.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "85",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "1-2 second pause in the bottom; stay tight and drive up."
+                },
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "4",
+                  "reps": "4",
+                  "percentage": "77.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use a controlled 1-2 second pause on every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Paused Bench Press",
+                  "sets": "4",
+                  "reps": "2",
+                  "percentage": "85",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Pause every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "5",
+                  "reps": "4",
+                  "percentage": "75",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "2",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Easy technique work. Box height: bench + 1 mat. Use normal high-bar stance and controlled descent."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "65",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Deload volume. Easy competition-style reps."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "2",
+                  "reps": "4",
+                  "percentage": "65",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "2",
+                  "reps": "3",
+                  "percentage": "65",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Easy deload technique work."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "70",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Use a competition pause."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "65",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "92.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "3",
+                  "percentage": "80",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "87.5",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "4",
+                  "percentage": "75",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "87.5",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "1-2 second pause in the bottom; stay tight and drive up."
+                },
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "4",
+                  "reps": "4",
+                  "percentage": "77.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use a controlled 1-2 second pause on every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Paused Bench Press",
+                  "sets": "4",
+                  "reps": "3",
+                  "percentage": "85",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Pause every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "5",
+                  "reps": "4",
+                  "percentage": "75",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 4 mats. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 4 mats."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "95",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "2",
+                  "percentage": "82.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "77.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Competition-style high-bar ATG squat; no intentional pause."
+                },
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "4",
+                  "reps": "3",
+                  "percentage": "80",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use consistent depth and high-bar technique."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "2",
+                  "percentage": "87.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Use a competition pause."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "5",
+                  "reps": "4",
+                  "percentage": "77.5",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 3 mats. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 3 mats."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "95",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "2",
+                  "percentage": "85",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "92.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "80",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "92.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "1-2 second pause in the bottom; stay tight and drive up."
+                },
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "82.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use a controlled 1-2 second pause on every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Paused Bench Press",
+                  "sets": "4",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Pause every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "4",
+                  "percentage": "80",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "2",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Easy technique work. Box height: bench + 2 mats. Use normal high-bar stance and controlled descent."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "4",
+                  "percentage": "67.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Deload volume. Easy competition-style reps."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "2",
+                  "reps": "3",
+                  "percentage": "67.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "2",
+                  "reps": "3",
+                  "percentage": "67.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Easy deload technique work."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "70",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Use a competition pause."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "65",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 1 mat. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 1 mat."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "97.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "2",
+                  "percentage": "82.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "3",
+                  "reps": "2",
+                  "percentage": "80",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "1-2 second pause in the bottom; stay tight and drive up."
+                },
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "3",
+                  "reps": "2",
+                  "percentage": "80",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use a controlled 1-2 second pause on every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Paused Bench Press",
+                  "sets": "3",
+                  "reps": "2",
+                  "percentage": "87.5",
+                  "rpe": "7.5",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Pause every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "4",
+                  "percentage": "75",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "100",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "2",
+                  "reps": "2",
+                  "percentage": "85",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "92.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "2",
+                  "reps": "2",
+                  "percentage": "82.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "92.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Competition-style high-bar ATG squat; no intentional pause."
+                },
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "2",
+                  "reps": "2",
+                  "percentage": "82.5",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use consistent depth and high-bar technique."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "1",
+                  "percentage": "90",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Use a competition pause."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "4",
+                  "reps": "3",
+                  "percentage": "77.5",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Work to a clean heavy single at RPE 8; do not grind. Box height: bench + 4 mats. Use normal high-bar stance."
+                },
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Backoff work at roughly 75-80% of today's box-squat top single. Keep 2-3 reps in reserve. Box height: bench + 4 mats."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "100",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Heavy single. Competition setup and pause. Target RPE 7-8; stop before grinding."
+                },
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "2",
+                  "reps": "1",
+                  "percentage": "87.5",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Controlled backoff work. Keep bar speed and technique consistent."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "95",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Conventional deadlift. Heavy but technically clean single; target RPE 7-8."
+                },
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "2",
+                  "reps": "1",
+                  "percentage": "85",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "1",
+                  "reps": "1",
+                  "percentage": "95",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "1-2 second pause in the bottom; stay tight and drive up."
+                },
+                {
+                  "exerciseName": "Paused High-Bar ATG Squat",
+                  "sets": "2",
+                  "reps": "1",
+                  "percentage": "85",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Backoff volume. Use a controlled 1-2 second pause on every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Paused Bench Press",
+                  "sets": "3",
+                  "reps": "1",
+                  "percentage": "92.5",
+                  "rpe": "8",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Pause every rep."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "3",
+                  "reps": "3",
+                  "percentage": "80",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "week": [
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Box Squat",
+              "set": [
+                {
+                  "exerciseName": "Box Squat",
+                  "sets": "2",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Easy technique work. Box height: bench + 3 mats. Use normal high-bar stance and controlled descent."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "2",
+                  "reps": "2",
+                  "percentage": "70",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Deload volume. Easy competition-style reps."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Chest-Supported Row",
+              "set": [
+                {
+                  "exerciseName": "Chest-Supported Row",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled reps."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "3",
+              "exerciseName": "Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Deadlift",
+                  "sets": "2",
+                  "reps": "2",
+                  "percentage": "70",
+                  "rpe": "",
+                  "tempo": "",
+                  "description": "Short-rest volume. Rest about 2 minutes early in the cycle and 2-3 minutes later. Stop if speed or technique drops sharply."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Overhead Press",
+              "set": [
+                {
+                  "exerciseName": "Overhead Press",
+                  "sets": "3",
+                  "reps": "5",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Keep 2-3 reps in reserve; supplemental to the three weekly bench exposures."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "8",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Leg Curl",
+              "set": [
+                {
+                  "exerciseName": "Leg Curl",
+                  "sets": "2",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "1",
+              "exerciseName": "Squat",
+              "set": [
+                {
+                  "exerciseName": "High-Bar ATG Squat",
+                  "sets": "2",
+                  "reps": "3",
+                  "percentage": "70",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Easy deload technique work."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "2",
+                  "reps": "3",
+                  "percentage": "65",
+                  "rpe": "6",
+                  "tempo": "",
+                  "description": "Singles/doubles/triples. Competition setup. Use a competition pause."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve. Add reps when 10 becomes easy; do not take sets to failure."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Cable Row",
+              "set": [
+                {
+                  "exerciseName": "Cable Row",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "day": [
+            {
+              "RMid": "",
+              "exerciseName": "Romanian Deadlift",
+              "set": [
+                {
+                  "exerciseName": "Romanian Deadlift",
+                  "sets": "3",
+                  "reps": "6",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Controlled eccentric; stop well short of technical failure."
+                }
+              ]
+            },
+            {
+              "RMid": "2",
+              "exerciseName": "Bench Press",
+              "set": [
+                {
+                  "exerciseName": "Bench Press",
+                  "sets": "2",
+                  "reps": "5",
+                  "percentage": "60",
+                  "rpe": "6.5",
+                  "tempo": "",
+                  "description": "Volume work. Smooth competition-style reps; no grinding."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Pushups",
+              "set": [
+                {
+                  "exerciseName": "Pushups",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": "Leave 2-4 reps in reserve."
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Lat Pulldown",
+              "set": [
+                {
+                  "exerciseName": "Lat Pulldown",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Biceps Curl",
+              "set": [
+                {
+                  "exerciseName": "Biceps Curl",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            },
+            {
+              "RMid": "",
+              "exerciseName": "Triceps Extension",
+              "set": [
+                {
+                  "exerciseName": "Triceps Extension",
+                  "sets": "3",
+                  "reps": "10",
+                  "percentage": "",
+                  "rpe": "7",
+                  "tempo": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

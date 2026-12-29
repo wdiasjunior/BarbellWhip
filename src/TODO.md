@@ -67,12 +67,14 @@
 
 # BUGS / RN Version Upgrade Bugs
 
-**update notes. for users on older versions, back up your training programs via the export button, clean the app data and cache then update the app, as there are some issues and incompatibilities found after some of the app dependencies got upgraded**
+**update notes. for users on older versions, back up your training programs via the export button, clean the app data and cache then update the app, as there are some issues and incompatibilities found after some of the app dependencies got upgraded to support newer android versions, performance improvements and new functionalities**
 
 - [ ] test the whole thing and check for new bugs/weird issues
 - [ ] test openbarbell integration
 
-- [ ] apk size got huge after the upgrade. wft happened?
+- [ ] apk size got huge after the react native upgrade. wft happened?
+
+- [ ] import program does not work on current android. fix applied (picker error handling + share intent path rewritten for new arch), needs verification on device
 
 - [-] programpage - "content shift" glitch on cold boot launch load
 - [x] programpage displays default program data on cold boot launch load

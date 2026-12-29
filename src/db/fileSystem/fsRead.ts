@@ -12,15 +12,16 @@ export const readJSON = async (programName: string, errorMessage?: string) => {
   return data;
 }
 
-export const readImportedJSON = async (fileURI: string, errorMessage?: string) => {
-  let data: any = "{}";
+// returns the file contents as a string, or null if the file could not be read.
+// callers must bail out on null instead of continuing with an empty payload.
+export const readImportedJSON = async (fileURI: string, errorMessage?: string): Promise<string | null> => {
   try {
-    data = await RNFS.readFile(fileURI);
+    return await RNFS.readFile(fileURI);
   } catch(error) {
-    console.error(error);
+    console.error("readImportedJSON failed for", fileURI, error);
     alert(errorMessage || "Error reading file.");
+    return null;
   }
-  return data;
 }
 
 export const getFileURI = async (programName: string, errorMessage?: string) => {

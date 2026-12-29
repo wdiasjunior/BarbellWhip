@@ -9,8 +9,8 @@ import android.provider.OpenableColumns;
 
 import com.facebook.react.ReactActivity;
 import com.facebook.react.ReactActivityDelegate;
-import com.facebook.react.bridge.Arguments;
-import com.facebook.react.bridge.WritableMap;
+import com.facebook.react.ReactHost;
+import com.facebook.react.bridge.ReactContext;
 import com.facebook.react.modules.core.DeviceEventManagerModule;
 import com.facebook.react.defaults.DefaultNewArchitectureEntryPoint;
 import com.facebook.react.defaults.DefaultReactActivityDelegate;
@@ -77,7 +77,7 @@ public class MainActivity extends ReactActivity {
 
   private String getFileName(Uri uri) {
     String result = null;
-    if(uri.getScheme().equals("content")) {
+    if("content".equals(uri.getScheme())) {
       try(Cursor cursor = getContentResolver().query(uri, null, null, null, null)) {
         if(cursor != null && cursor.moveToFirst()) {
           result = cursor.getString(cursor.getColumnIndex(OpenableColumns.DISPLAY_NAME));
@@ -91,12 +91,18 @@ public class MainActivity extends ReactActivity {
   }
 
   private void sendToReactNative(String type, String data, @Nullable String fileName) {
-    WritableMap params = Arguments.createMap();
-    params.putString("type", type);
-    params.putString("data", data);
-    if(fileName != null) {
-      params.putString("fileName", fileName);
+    // Always stash the file: on a cold start the React context does not exist yet, and even when it
+    // does, the JS listener may not be subscribed yet. JS pulls the file via
+    // FileOpenerModule.getPendingShareIntent() both on mount and whenever the "ShareIntent" poke arrives.
+    FileOpenerModule.setPendingShareIntent(type, data, fileName);
+
+    // New architecture (bridgeless): the context lives on the ReactHost, not on a ReactInstanceManager.
+    ReactHost reactHost = getReactHost();
+    ReactContext reactContext = reactHost != null ? reactHost.getCurrentReactContext() : null;
+    if(reactContext != null) {
+      reactContext
+        .getJSModule(DeviceEventManagerModule.RCTDeviceEventEmitter.class)
+        .emit("ShareIntent", null);
     }
-    getReactInstanceManager().getCurrentReactContext().getJSModule(DeviceEventManagerModule.RCTDeviceEventEmitter.class).emit("ShareIntent", params);
   }
 }

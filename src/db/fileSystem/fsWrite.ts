@@ -25,11 +25,13 @@ export const writeToJSON = async (programName: string, programJSON: object, erro
   }
 }
 
-export const importJSON = async (programName: string, programJSON: object, isIntentImport: boolean, errorMessage?: string) => {
-  const parsed = typeof programJSON === "string" ? JSON.parse(programJSON) : programJSON;
-  const _programNameFromJSON = parsed.programName;
+export const importJSON = async (programName: string, programJSON: object | string, isIntentImport: boolean, errorMessage?: string) => {
   try {
-    const availableFileName = await getAvailableFileName(_programNameFromJSON);
+    const parsed: any = typeof programJSON === "string" ? JSON.parse(programJSON) : programJSON;
+    // prefer the program name stored in the file, fall back to the picked file's name
+    const nameFromJSON = typeof parsed?.programName === "string" ? parsed.programName.trim() : "";
+    const baseName = nameFromJSON !== "" ? nameFromJSON : programName.replace(".json", "");
+    const availableFileName = await getAvailableFileName(baseName);
     const fileUri = `${RNFS.ExternalDirectoryPath}/${availableFileName}`;
     const contents = typeof programJSON === "string" ? programJSON : JSON.stringify(programJSON, null, 2);
     await RNFS.writeFile(fileUri, contents);
